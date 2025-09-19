@@ -1,0 +1,45 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+136
+'Ejercicio elaborado por Juan Sebastian Porras Sicua XD', 'Este programa podras saber si una fraccion es propia, impropia o equivalente'
+4
+1
+55
+'A continuacion ingrese el numerardor y el denominador'
+5
+1
+21
+numerador,denominador
+7
+0
+1
+21
+numerador=denominador
+7
+0
+1
+21
+numerador>denominador
+4
+1
+25
+'Esta fraccion es propia'
+13
+4
+1
+27
+'Esta fraccion es impropia'
+13
+13
+4
+1
+29
+'Es una fraccion equivalente'
+13
+1

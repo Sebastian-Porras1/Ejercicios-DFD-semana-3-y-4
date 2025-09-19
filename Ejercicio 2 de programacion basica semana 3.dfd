@@ -1,0 +1,40 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+114
+'Ejercicio elaborado por Juan Sebastian Porras Sicua XD', 'Este programa podras saber si un numero es impar o par'
+4
+1
+42
+A continuacion ingrese el numero que desee
+5
+1
+3
+num
+6
+1
+10
+validacion
+9
+num mod 2
+7
+0
+1
+14
+validacion = 0
+4
+1
+23
+num, ' un numero impar'
+13
+4
+1
+24
+num, ' es un numero par'
+13
+1

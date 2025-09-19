@@ -1,0 +1,44 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+38
+'Conversor de centigrados a farengeit'
+4
+1
+30
+'Ingrese valor en centigrados'
+5
+1
+1
+x
+6
+1
+1
+b
+10
+(x*9/5)+32
+4
+1
+15
+b, ' farengeit'
+7
+0
+1
+5
+b>212
+4
+1
+51
+'No alcanza el punto de ebullición le falta ',b-212
+13
+4
+1
+35
+'Si alcanza el punto de ebullición'
+13
+1
